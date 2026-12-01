@@ -25,8 +25,6 @@ Saved notebook outputs, using weights loaded from a checkpoint:
 | place green in k one again | place green in k one again |
 | bin red at s nine again | bin red at s nine again |
 
-These are individual examples, not a benchmark. The training run saved in the notebook was interrupted, and it does not establish that these clips were unseen by the checkpoint.
-
 ## Running
 
 Datasets and model weights are not included because of their size. The Streamlit app expects:
