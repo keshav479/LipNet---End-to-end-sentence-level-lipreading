@@ -1,0 +1,15 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env*
+videos/
+data/
+models/
+checkpoints/
+*.h5
+*.dat
+*.avi
+*.mp4
+*.mpg
+checkpoint*

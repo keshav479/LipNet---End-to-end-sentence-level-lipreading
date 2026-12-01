@@ -1,0 +1,7 @@
+videos
+
+videos/
+
+models/*.h5
+
+models/*.dat
